@@ -2,7 +2,7 @@
   "name": "portfolio",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://cloudmithun.github.io/my-portfolio",
+  "homepage": "https://cloudmithun.github.io/my-portfolio-cloudflare",
   "dependencies": {
     "@emailjs/browser": "^5.0.3",
     "@testing-library/dom": "^10.4.2",
@@ -19,7 +19,7 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
-    "build:github": "cross-env PUBLIC_URL=/my-portfolio REACT_APP_ROUTER_BASENAME=/my-portfolio react-scripts build",
+    "build:github": "cross-env PUBLIC_URL=/my-portfolio-cloudflare REACT_APP_ROUTER_BASENAME=/my-portfolio-cloudflare react-scripts build",
     "build:cloudflare": "cross-env PUBLIC_URL=. REACT_APP_ROUTER_BASENAME=/ react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
